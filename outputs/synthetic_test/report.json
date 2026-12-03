@@ -1,0 +1,58 @@
+{
+  "setup": {
+    "frames": 150,
+    "fps": 25.0,
+    "static_vehicles": 2,
+    "moving_vehicle_ground_speed_px_s": 128.5,
+    "moving_vehicle_heading_deg": 79.5,
+    "camera": "pan right+down ~110 px/s, zoom-in 10 %"
+  },
+  "results": {
+    "cmc_on": {
+      "MOVING": {
+        "correct": 137,
+        "decided": 137,
+        "accuracy_pct": 100.0,
+        "speed_bodylen_s_p05_p50_p95": [
+          0.503,
+          0.53,
+          0.547
+        ]
+      },
+      "STATIONARY": {
+        "correct": 231,
+        "decided": 231,
+        "accuracy_pct": 100.0,
+        "speed_bodylen_s_p05_p50_p95": [
+          0.011,
+          0.017,
+          0.025
+        ]
+      },
+      "pending_rows": 39
+    },
+    "cmc_off": {
+      "MOVING": {
+        "correct": 137,
+        "decided": 137,
+        "accuracy_pct": 100.0,
+        "speed_bodylen_s_p05_p50_p95": [
+          0.288,
+          0.305,
+          0.319
+        ]
+      },
+      "STATIONARY": {
+        "correct": 0,
+        "decided": 231,
+        "accuracy_pct": 0.0,
+        "speed_bodylen_s_p05_p50_p95": [
+          0.375,
+          0.542,
+          0.583
+        ]
+      },
+      "pending_rows": 39
+    }
+  }
+}

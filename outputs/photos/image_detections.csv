@@ -1,0 +1,9 @@
+image,label,conf,x1,y1,x2,y2
+m1a2_abrams.jpg,armored vehicle,0.446,669.4,328.1,1417.1,1095.1
+m60a1_aerial_three.jpg,armored vehicle,0.789,406.6,1920.4,866.3,2329.5
+m60a1_aerial_three.jpg,military vehicle,0.483,189.6,398.1,430.0,677.0
+m60a1_aerial_three.jpg,armored vehicle,0.429,1104.9,882.4,1407.9,1174.2
+m60a1_aerial_three.jpg,armored vehicle,0.358,405.9,2098.4,808.6,2330.3
+m60a1_aerial_two.jpg,armored vehicle,0.773,1359.8,876.0,1806.8,1204.0
+m60a1_aerial_two.jpg,armored vehicle,0.577,269.6,731.6,617.2,1031.8
+task_force_iron_poland.jpg,military vehicle,0.608,265.4,221.8,1100.7,727.8

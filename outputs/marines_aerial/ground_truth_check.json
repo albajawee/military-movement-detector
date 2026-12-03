@@ -1,0 +1,142 @@
+{
+  "tracks": [
+    {
+      "track_id": 2,
+      "label": "armored vehicle",
+      "n": 4,
+      "ref_speed_median": 0.067,
+      "ref_speed_min": 0.047,
+      "ref_speed_max": 0.084,
+      "reference": "ambiguous",
+      "detector_moving_pct": 25.0,
+      "agreement": "1/1"
+    },
+    {
+      "track_id": 3,
+      "label": "armored vehicle",
+      "n": 6,
+      "ref_speed_median": 0.075,
+      "ref_speed_min": 0.042,
+      "ref_speed_max": 0.099,
+      "reference": "ambiguous",
+      "detector_moving_pct": 50.0,
+      "agreement": "1/1"
+    },
+    {
+      "track_id": 4,
+      "label": "armored vehicle",
+      "n": 1,
+      "ref_speed_median": 0.039,
+      "ref_speed_min": 0.039,
+      "ref_speed_max": 0.039,
+      "reference": "STATIONARY",
+      "detector_moving_pct": 0.0,
+      "agreement": "1/1"
+    },
+    {
+      "track_id": 6,
+      "label": "armored vehicle",
+      "n": 5,
+      "ref_speed_median": 0.079,
+      "ref_speed_min": 0.046,
+      "ref_speed_max": 0.103,
+      "reference": "ambiguous",
+      "detector_moving_pct": 60.0,
+      "agreement": "0/1"
+    },
+    {
+      "track_id": 7,
+      "label": "armored vehicle",
+      "n": 1,
+      "ref_speed_median": 0.03,
+      "ref_speed_min": 0.03,
+      "ref_speed_max": 0.03,
+      "reference": "STATIONARY",
+      "detector_moving_pct": 0.0,
+      "agreement": "1/1"
+    },
+    {
+      "track_id": 10,
+      "label": "armored vehicle",
+      "n": 6,
+      "ref_speed_median": 0.153,
+      "ref_speed_min": 0.028,
+      "ref_speed_max": 0.198,
+      "reference": "MOVING",
+      "detector_moving_pct": 16.7,
+      "agreement": "2/5"
+    },
+    {
+      "track_id": 11,
+      "label": "armored vehicle",
+      "n": 5,
+      "ref_speed_median": 0.012,
+      "ref_speed_min": 0.003,
+      "ref_speed_max": 0.043,
+      "reference": "STATIONARY",
+      "detector_moving_pct": 0.0,
+      "agreement": "5/5"
+    },
+    {
+      "track_id": 13,
+      "label": "armored vehicle",
+      "n": 5,
+      "ref_speed_median": 0.02,
+      "ref_speed_min": 0.018,
+      "ref_speed_max": 0.031,
+      "reference": "STATIONARY",
+      "detector_moving_pct": 0.0,
+      "agreement": "5/5"
+    },
+    {
+      "track_id": 14,
+      "label": "armored vehicle",
+      "n": 5,
+      "ref_speed_median": 0.038,
+      "ref_speed_min": 0.026,
+      "ref_speed_max": 0.062,
+      "reference": "STATIONARY",
+      "detector_moving_pct": 20.0,
+      "agreement": "3/4"
+    },
+    {
+      "track_id": 15,
+      "label": "armored vehicle",
+      "n": 5,
+      "ref_speed_median": 0.304,
+      "ref_speed_min": 0.287,
+      "ref_speed_max": 0.318,
+      "reference": "MOVING",
+      "detector_moving_pct": 100.0,
+      "agreement": "5/5"
+    },
+    {
+      "track_id": 16,
+      "label": "armored vehicle",
+      "n": 14,
+      "ref_speed_median": 0.502,
+      "ref_speed_min": 0.21,
+      "ref_speed_max": 0.547,
+      "reference": "MOVING",
+      "detector_moving_pct": 100.0,
+      "agreement": "14/14"
+    },
+    {
+      "track_id": 18,
+      "label": "armored vehicle",
+      "n": 3,
+      "ref_speed_median": 0.427,
+      "ref_speed_min": 0.42,
+      "ref_speed_max": 0.432,
+      "reference": "MOVING",
+      "detector_moving_pct": 100.0,
+      "agreement": "3/3"
+    }
+  ],
+  "scored": 46,
+  "agree": 41,
+  "ambiguous": 14,
+  "dt": 1.5,
+  "moving_above": 0.15,
+  "still_below": 0.05
+}

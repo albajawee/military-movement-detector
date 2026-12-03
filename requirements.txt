@@ -1,0 +1,4 @@
+# Tested on macOS (Apple M4, MPS GPU), Python 3.9, torch 2.8.0
+ultralytics==8.4.225
+lap>=0.5.12
+clip @ git+https://github.com/ultralytics/CLIP.git@7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40

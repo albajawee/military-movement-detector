@@ -1,0 +1,67 @@
+{
+  "source": "outputs/synthetic_test/synthetic_pan_zoom.mp4",
+  "fps": 25.0,
+  "frames_processed": 150,
+  "processing_fps": 4.47,
+  "model": "yoloe-26l-seg.pt",
+  "target_prompts": [
+    "tank",
+    "battle tank",
+    "armored personnel carrier",
+    "infantry fighting vehicle",
+    "armored car",
+    "military truck",
+    "self-propelled howitzer",
+    "artillery gun",
+    "military vehicle"
+  ],
+  "n_targets": 3,
+  "n_moving": 3,
+  "targets": [
+    {
+      "id": 1,
+      "label": "armored vehicle",
+      "first_seen_s": 0.0,
+      "last_seen_s": 5.96,
+      "duration_s": 5.96,
+      "frames": 150,
+      "mean_conf": 0.728,
+      "moving_pct": 100.0,
+      "max_speed_px_s": 76.9,
+      "path_px": 377.7,
+      "last_state": "MOVING",
+      "last_direction": "NE",
+      "verdict": "MOVING"
+    },
+    {
+      "id": 2,
+      "label": "armored vehicle",
+      "first_seen_s": 0.0,
+      "last_seen_s": 4.24,
+      "duration_s": 4.24,
+      "frames": 107,
+      "mean_conf": 0.625,
+      "moving_pct": 100.0,
+      "max_speed_px_s": 93.2,
+      "path_px": 345.5,
+      "last_state": "MOVING",
+      "last_direction": "W",
+      "verdict": "MOVING"
+    },
+    {
+      "id": 3,
+      "label": "armored vehicle",
+      "first_seen_s": 0.0,
+      "last_seen_s": 5.96,
+      "duration_s": 5.96,
+      "frames": 150,
+      "mean_conf": 0.652,
+      "moving_pct": 100.0,
+      "max_speed_px_s": 96.5,
+      "path_px": 475.4,
+      "last_state": "MOVING",
+      "last_direction": "NW",
+      "verdict": "MOVING"
+    }
+  ]
+}

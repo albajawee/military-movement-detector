@@ -1,0 +1,2 @@
+# Keep Unix line endings in shell scripts, also when cloned on Windows (needed for WSL / Git Bash)
+*.sh text eol=lf

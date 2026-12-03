@@ -1,0 +1,15 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model files: downloaded automatically into weights/ on the first run (~330 MB, too big for git)
+weights/
+*.pt
+mobileclip*.ts
+
+# Ultralytics training runs, OS files
+runs/
+.DS_Store
